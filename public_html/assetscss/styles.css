@@ -1,0 +1,5 @@
+/* Basic polish */
+body { background:#f7f7fb; }
+.card { border-radius:14px; }
+.navbar { position: sticky; top:0; z-index: 100; }
+.container { max-width: 1000px; }
